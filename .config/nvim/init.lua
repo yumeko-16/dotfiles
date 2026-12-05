@@ -10,6 +10,7 @@ require("config.snippets")
 vim.pack.add({
   "https://github.com/MunifTanjim/nui.nvim",
   "https://github.com/acidsugarx/babel.nvim",
+  "https://github.com/cocopon/iceberg.vim",
   "https://github.com/folke/noice.nvim",
   "https://github.com/folke/snacks.nvim",
   "https://github.com/folke/which-key.nvim",
@@ -32,7 +33,6 @@ vim.pack.add({
     version = "refactor/v2",
   },
   "https://github.com/rcarriga/nvim-notify",
-  "https://github.com/rebelot/kanagawa.nvim",
   "https://github.com/romus204/tree-sitter-manager.nvim",
   "https://github.com/simeji/winresizer",
   "https://github.com/sindrets/diffview.nvim",
@@ -64,4 +64,4 @@ require("plugins.conform")
 require("plugins.babel")
 require("plugins.tree-sitter-manager")
 require("plugins.nvim-ts-autotag")
-require("plugins.kanagawa")
+require("plugins.iceberg")
