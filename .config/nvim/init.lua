@@ -41,7 +41,6 @@ vim.pack.add({
   "https://github.com/stevearc/conform.nvim",
   "https://github.com/stevearc/oil.nvim",
   "https://github.com/tpope/vim-fugitive",
-  "https://github.com/suiramdev/cursorcli.nvim",
   "https://github.com/windwp/nvim-ts-autotag",
 })
 
@@ -60,7 +59,6 @@ require("plugins.diffview")
 require("plugins.gitgraph")
 require("plugins.mini.pairs")
 require("plugins.vim-better-whitespace")
-require("plugins.cursorcli")
 require("plugins.csvview")
 require("plugins.conform")
 require("plugins.babel")
