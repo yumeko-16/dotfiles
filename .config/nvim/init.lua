@@ -19,7 +19,6 @@ vim.pack.add({
   "https://github.com/hrsh7th/cmp-nvim-lsp",
   "https://github.com/hrsh7th/cmp-path",
   "https://github.com/hrsh7th/nvim-cmp",
-  "https://github.com/iamcco/markdown-preview.nvim",
   "https://github.com/isakbm/gitgraph.nvim",
   "https://github.com/lewis6991/gitsigns.nvim",
   "https://github.com/mason-org/mason.nvim",
@@ -36,6 +35,8 @@ vim.pack.add({
   },
   "https://github.com/rcarriga/nvim-notify",
   "https://github.com/romus204/tree-sitter-manager.nvim",
+  "https://github.com/selimacerbas/kitehost.nvim",
+  "https://github.com/selimacerbas/mdkite.nvim",
   "https://github.com/simeji/winresizer",
   "https://github.com/sindrets/diffview.nvim",
   "https://github.com/stevearc/conform.nvim",
@@ -64,5 +65,5 @@ require("plugins.conform")
 require("plugins.babel")
 require("plugins.tree-sitter-manager")
 require("plugins.nvim-ts-autotag")
-require("plugins.markdown-preview")
+require("plugins.mdkite")
 require("plugins.iceberg")
