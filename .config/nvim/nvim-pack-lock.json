@@ -98,7 +98,7 @@
       "version": "'refactor/v2'"
     },
     "nvim-treesitter": {
-      "rev": "adb5e8f64e96dd372bc77aab5fdab6bc7544fef0",
+      "rev": "0ea9b65612c28ea189430686c57c37df9b0b9551",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-ts-autotag": {
