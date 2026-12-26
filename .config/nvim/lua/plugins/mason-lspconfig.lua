@@ -8,6 +8,7 @@ require("mason-lspconfig").setup({
     "ts_ls",
     "jsonls",
     "taplo",
+    "stylelint_lsp",
   },
   automatic_enable = false,
 })
