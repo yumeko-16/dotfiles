@@ -89,10 +89,6 @@
       "src": "https://github.com/petertriho/nvim-scrollbar",
       "version": "'refactor/v2'"
     },
-    "nvim-treesitter": {
-      "rev": "cfd7088c943132deed5676f2f41721d2f63b40f7",
-      "src": "https://github.com/nvim-treesitter/nvim-treesitter"
-    },
     "nvim-ts-autotag": {
       "rev": "1d0a655cbb22cfd01d489bf95e990b40d075b477",
       "src": "https://github.com/windwp/nvim-ts-autotag"
