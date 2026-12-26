@@ -7,7 +7,6 @@ snacks.setup({
     sources = {
       files = {
         hidden = true,
-        no_ignore = true,
       },
     },
   },
