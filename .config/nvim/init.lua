@@ -13,7 +13,6 @@ vim.pack.add({
   "https://github.com/cocopon/iceberg.vim",
   "https://github.com/folke/noice.nvim",
   "https://github.com/folke/snacks.nvim",
-  "https://github.com/folke/which-key.nvim",
   "https://github.com/hat0uma/csvview.nvim",
   "https://github.com/hrsh7th/cmp-buffer",
   "https://github.com/hrsh7th/cmp-nvim-lsp",
